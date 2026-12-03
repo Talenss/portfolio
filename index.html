@@ -4,256 +4,342 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Isaiah Talens · Web Developer</title>
-<meta name="description" content="Isaiah Talens — web developer, SEO writer and e-commerce VA from Angeles City, Pampanga. Open to remote work.">
+<meta name="description" content="Isaiah Talens — web developer, SEO writer and e-commerce VA from Angeles City, Pampanga. BSIT graduate, open to remote work.">
+<meta property="og:title" content="Isaiah Talens · Web Developer">
+<meta property="og:description" content="Web developer, SEO writer and e-commerce VA. Open to remote work.">
+<meta property="og:image" content="img/formal.jpg">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* VOICE: a confident young developer's front door; warm, direct, no fluff.
-   IDEA: a printed job-fair name badge — one card that says who, what, and how to reach.
-   PICTURE: Isaiah's graduation photo rising out of a coral disc on a deep pine ground.
-   COLOUR and TYPE: pine #12302b ground, white, coral #ff6b4a accent; Archivo 800 titles, Inter body.
-   LAYOUT: pine hero band to the edges, then white bands: capstone, projects, experience, skills, certs, words, contact. */
-:root{color-scheme:light dark;--pine:#12302b;--pine2:#1b4038;--coral:#ff6b4a;--bg:light-dark(#ffffff,#0e1513);--ink:light-dark(#14201d,#e7efec);--soft:light-dark(#5a6a66,#a3b3ae);--line:light-dark(#e3e9e7,#24312e);--card:light-dark(#f4f7f6,#16211e)}
+/* VOICE: a composed young professional — the same calm confidence as his studio portraits.
+   IDEA: the barong Tagalog he wears: cream silk with a bold black diagonal-striped placket.
+   PICTURE: his seated portrait melting into a graphite studio backdrop, the placket stripe running beside it.
+   COLOUR and TYPE: graphite #2c2f33 studio ground, barong cream #f6f0e3, ink black, hood red #c8372d accent; Archivo + Inter.
+   LAYOUT: graphite hero to the edges; cream and white bands below; stripe dividers stitch the sections together. */
+:root{color-scheme:light dark;--graph:#2c2f33;--char:#1b1d20;--cream:light-dark(#f6f0e3,#1f1d1a);--paper:light-dark(#ffffff,#141518);--ink:light-dark(#17191b,#ece7dc);--soft:light-dark(#5b5f63,#a9a49a);--line:light-dark(#e6dfcf,#2e2c28);--red:#c8372d;--redhi:#e04a3f}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.62 Inter,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
-h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:8px}
-h3{font-size:20px}
-.wrap{max-width:1180px;margin:0 auto}
-.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
-.lead{color:var(--soft);max-width:62ch;margin:0 0 28px}
-nav{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff;border-bottom:1px solid #ffffff1a}
-nav .wrap{display:flex;align-items:center;gap:18px;padding:12px max(5vw,18px);flex-wrap:wrap}
-nav img{width:34px;height:34px;filter:invert(1)}
-nav .links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px}
-nav .links a{text-decoration:none;opacity:.85;padding:6px 0}nav .links a:hover{opacity:1;text-decoration:underline}
-.hero{background:var(--pine);color:#fff}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;background:#ffffff14;border:1px solid #ffffff2a;border-radius:99px;padding:6px 14px;font-size:14px;margin-bottom:22px}
-.dot{width:9px;height:9px;border-radius:50%;background:#5ee08f;box-shadow:0 0 0 4px #5ee08f33}
-.hero h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.02em}
-.hero .role{font-size:clamp(19px,2.2vw,24px);color:#ffd6cc;margin:14px 0 18px;font-weight:500}
-.hero p{max-width:56ch;color:#d5e3df;margin:0 0 28px}
+img{max-width:100%}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.06;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:20px;font-weight:700}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,18px)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.head p{color:var(--soft);max-width:52ch;margin:10px 0 0}
+.stripe{height:14px;background:repeating-linear-gradient(-45deg,#16181a 0 12px,#f6f0e3 12px 24px)}
+.vstripe{position:absolute;top:0;bottom:0;width:18px;background:repeating-linear-gradient(-45deg,#16181a 0 9px,#f6f0e3 9px 18px)}
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--char) 92%,transparent);backdrop-filter:blur(10px);color:#f6f0e3}
+nav .wrap{display:flex;align-items:center;gap:16px;padding:10px max(5vw,18px);flex-wrap:wrap}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px Archivo,Inter,sans-serif}
+nav .brand img{width:32px;height:32px;filter:invert(1)}
+nav .links{display:flex;gap:2px 20px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+nav .links a{text-decoration:none;opacity:.8;padding:8px 0}nav .links a:hover{opacity:1;color:#fff}
+nav .cta{background:var(--red);color:#fff;padding:8px 16px;border-radius:99px;text-decoration:none;font-weight:600;font-size:15px}
+nav .cta:hover{background:var(--redhi)}
+/* hero */
+.hero{position:relative;background:var(--graph);color:#f6f0e3;overflow:hidden;min-height:min(92vh,860px);display:grid}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);width:100%;align-items:center;padding:0 max(5vw,18px)}
+.hero .text{padding:clamp(56px,8vw,110px) 0}
+.hero .photo{position:absolute;right:0;top:0;bottom:0;width:min(48vw,680px);z-index:1}
+.hero .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
+.hero .vstripe{left:0;z-index:2;opacity:.9}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:14.5px;background:#ffffff12;border:1px solid #ffffff26;border-radius:99px;padding:7px 15px;margin-bottom:26px}
+.status i{width:9px;height:9px;border-radius:50%;background:#62e39a;box-shadow:0 0 0 4px #62e39a33}
+.hero h1{font-size:clamp(46px,7.2vw,96px);font-weight:800;letter-spacing:-.025em;line-height:.98}
+.hero h1 span{display:block;color:#cfc8b8;font-weight:500;font-size:.42em;letter-spacing:0;margin-top:14px}
+.hero p.intro{font-size:clamp(17px,1.5vw,19px);color:#dcd6c9;max-width:50ch;margin:24px 0 32px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:12px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font:600 16px Inter,sans-serif}
-.btn.main{background:var(--coral);color:#1b0f0b}.btn.main:hover{background:#ff8466}
-.btn.ghost{border-color:#ffffff55;color:#fff;background:none}.btn.ghost:hover{border-color:#fff}
-.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-.portrait{position:relative;aspect-ratio:1/1.08;max-width:440px;justify-self:center;width:100%}
-.portrait::before{content:"";position:absolute;inset:14% 4% 0;border-radius:50% 50% 24px 24px;background:radial-gradient(circle at 35% 30%,#ff8a6e,var(--coral) 55%,#d94d2e)}
-.portrait img{position:relative;display:block;width:100%;height:100%;object-fit:contain;object-position:bottom}
-.badge{position:absolute;left:-6%;bottom:8%;background:#fff;color:#14201d;border-radius:14px;padding:12px 16px;box-shadow:0 18px 40px #0005;font-size:14px;line-height:1.35}
-.badge b{display:block;font-family:Archivo;font-size:17px}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:40px;padding-top:22px;border-top:1px solid #ffffff22;color:#cfe0db;font-size:15px}
-.facts b{color:#fff}
-.feature{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(22px,4vw,48px);align-items:start}
-.shot{border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px #0b1a1626;background:var(--card)}
-.shot img{display:block;width:100%;height:auto}
-.kicker{color:var(--coral);font-weight:600;font-size:15px;margin-bottom:10px}
-ul.ticks{list-style:none;padding:0;margin:16px 0 20px;display:grid;gap:8px}
-ul.ticks li{padding-left:26px;position:relative}
-ul.ticks li::before{content:"";position:absolute;left:4px;top:.62em;width:10px;height:10px;border-radius:3px;background:var(--coral)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
-.chips li{background:var(--card);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
-.btn.dark{background:var(--pine);color:#fff}.btn.dark:hover{background:var(--pine2)}
-.btn.line{border-color:var(--line);color:var(--ink)}.btn.line:hover{border-color:var(--ink)}
-.alt{background:var(--card)}
-.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
-.card{background:var(--bg);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.card .img{aspect-ratio:16/11;overflow:hidden;background:var(--pine)}
-.card .img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:transform .5s}
-.card:hover .img img{transform:scale(1.04)}
-.card .body{padding:20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:12px;text-decoration:none;font:600 16px Inter,sans-serif;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--redhi)}
+.btn.cream{border-color:#f6f0e366;color:#f6f0e3;background:none}.btn.cream:hover{border-color:#f6f0e3}
+.btn.dark{background:var(--char);color:#f6f0e3}
+.btn.outline{border-color:var(--ink);color:var(--ink);background:none}
+a:focus-visible,.btn:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:48px;border-top:1px solid #ffffff22;max-width:620px}
+.stats div{padding:16px 16px 0 0}
+.stats b{display:block;font:800 clamp(26px,3vw,34px) Archivo,Inter,sans-serif;color:#fff}
+.stats span{font-size:13.5px;color:#bdb6a7;line-height:1.35;display:block}
+/* about */
+.about{background:var(--cream)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,5vw,72px);align-items:center}
+.frame{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 30px 60px #1b1d2033;aspect-ratio:4/5;background:var(--graph)}
+.frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.frame .vstripe{right:0;left:auto}
+.frame figcaption{position:absolute;left:14px;bottom:14px;background:#f6f0e3;color:#17191b;font-size:13.5px;font-weight:600;padding:7px 12px;border-radius:99px}
+.about p{margin:0 0 16px;max-width:60ch}
+.about .lead{font:600 clamp(20px,2vw,24px)/1.4 Archivo,Inter,sans-serif;margin-bottom:20px;max-width:none}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.pill{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px}
+.pill b{display:block;font-family:Archivo,Inter,sans-serif;font-size:16px}
+/* capstone */
+.cap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,56px);align-items:center}
+.browser{border-radius:16px;overflow:hidden;background:var(--char);box-shadow:0 30px 70px #1b1d2033;border:1px solid var(--line)}
+.browser .bar{display:flex;gap:7px;align-items:center;padding:11px 14px;background:#2a2c30}
+.browser .bar i{width:11px;height:11px;border-radius:50%;background:#55585d}
+.browser .bar i:first-child{background:#ff5f57}.browser .bar i:nth-child(2){background:#febc2e}.browser .bar i:nth-child(3){background:#28c840}
+.browser .bar span{margin-left:12px;font-size:13px;color:#aeb2b7;background:#1b1d20;border-radius:7px;padding:4px 12px;flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.browser img{display:block;width:100%}
+.kick{color:var(--red);font-weight:600;font-size:15px;margin-bottom:10px;display:block}
+.cap p{color:var(--soft);margin:14px 0}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:22px 0}
+.feat div{background:var(--cream);border-radius:14px;padding:14px 16px;font-size:14.5px;line-height:1.45}
+.feat b{display:block;font:700 22px Archivo,Inter,sans-serif;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 24px}
+.chips li{border:1px solid var(--line);border-radius:99px;padding:5px 13px;font-size:14px;background:var(--paper)}
+/* projects */
+.alt{background:var(--cream)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{background:var(--paper);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 22px 44px #1b1d2022}
+.card .img{aspect-ratio:16/11;overflow:hidden;background:var(--graph)}
+.card .img img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.card .body{padding:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card .meta{font-size:13.5px;color:var(--soft)}
 .card p{margin:0;color:var(--soft)}
-.card .meta{font-size:14px;color:var(--soft)}
-.card .act{margin-top:auto;display:flex;gap:16px;font-weight:600}
-.card .act a{color:var(--coral);text-decoration:none}.card .act a:hover{text-decoration:underline}
-.ph{display:grid;place-items:center;height:100%;color:#fff;font:800 34px Archivo;background:linear-gradient(135deg,#7a1f1f,#c4352c)}
-.time{list-style:none;padding:0;margin:0;display:grid;gap:0}
-.time li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:24px;padding:22px 0;border-top:1px solid var(--line)}
-.time .when{color:var(--soft);font-size:15px;white-space:nowrap}
-.time h3{font-size:19px}.time .org{color:var(--coral);font-weight:600;font-size:15px;margin:2px 0 6px}
+.card .act{margin-top:auto;padding-top:6px;display:flex;gap:18px;font-weight:600}
+.card .act a{color:var(--red);text-decoration:none}.card .act a:hover{text-decoration:underline}
+.ph{height:100%;display:grid;place-items:center;background:repeating-linear-gradient(-45deg,#2c2f33 0 22px,#32363b 22px 44px);color:#f6f0e3;font:800 36px Archivo,Inter,sans-serif}
+/* experience */
+.xp{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:start}
+.xp aside{position:sticky;top:96px}
+.xp aside p{color:var(--soft)}
+.time{list-style:none;margin:0;padding:0;position:relative}
+.time::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:var(--line)}
+.time li{position:relative;padding:0 0 30px 40px}
+.time li::before{content:"";position:absolute;left:0;top:6px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.time li:first-child::before{background:var(--red)}
+.time .when{font-size:14px;color:var(--soft);font-weight:500}
+.time h3{margin:4px 0 2px}
+.time .org{color:var(--red);font-weight:600;font-size:15px;margin-bottom:6px}
 .time p{margin:0;color:var(--soft)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:22px}
-.skills h3{font-size:17px;margin-bottom:12px}
-.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:22px}
-.cert{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg);text-decoration:none;display:block}
+/* skills + certs */
+.darkband{background:var(--graph);color:#f6f0e3}
+.darkband .head p{color:#bdb6a7}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-bottom:56px}
+.skill{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:16px;padding:22px}
+.skill h3{font-size:17px;margin-bottom:14px;color:#fff}
+.skill ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:7px}
+.skill li{background:#f6f0e314;border-radius:8px;padding:4px 10px;font-size:14px;color:#e8e2d4}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.cert{display:block;text-decoration:none;background:#f6f0e3;color:#17191b;border-radius:16px;overflow:hidden;transition:transform .25s}
+.cert:hover{transform:translateY(-4px)}
 .cert img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
-.cert div{padding:14px 16px;font-size:15px}.cert b{display:block}
-.cert span{color:var(--soft);font-size:14px}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px}
-blockquote{margin:0;padding:24px;border-radius:16px;background:var(--bg);border:1px solid var(--line);position:relative}
-blockquote p{margin:0 0 14px}
-blockquote footer{font-weight:600;font-size:15px}blockquote footer span{color:var(--soft);font-weight:400}
-details{border-top:1px solid var(--line);padding:18px 0}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font:600 19px Archivo,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::after{content:"+";color:var(--coral);font-size:24px;line-height:1}
-details[open] summary::after{content:"–"}
-details p{color:var(--soft);max-width:70ch}
-.contact{background:var(--pine);color:#fff}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
-.contact h2{font-size:clamp(34px,4.6vw,54px)}
-.contact p{color:#d5e3df}
+.cert div{padding:14px 18px}.cert b{display:block;font-family:Archivo,Inter,sans-serif}.cert span{font-size:14px;color:#5b5f63}
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+blockquote{margin:0;background:var(--paper);border-radius:18px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column}
+blockquote::before{content:"\201C";font:800 64px/0.6 Archivo,Inter,sans-serif;color:var(--red);height:28px}
+blockquote p{margin:0 0 18px;flex:1}
+blockquote footer{font-weight:600;font-size:15px}blockquote footer span{color:var(--soft);font-weight:400;display:block;font-size:14px}
+/* writing */
+.writing{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px)}
+.writing .frame{aspect-ratio:auto;height:100%;max-height:520px}
+details{border-top:1px solid var(--line);padding:20px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font:700 20px Archivo,Inter,sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--red);font-size:26px;line-height:1}
+details[open] summary::after{content:"\2013"}
+summary .teaser{display:block;font:400 15px Inter,sans-serif;color:var(--soft);margin-top:6px}
+details p{color:var(--soft);max-width:68ch}
+/* contact */
+.contact{background:var(--char);color:#f6f0e3;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.me{display:flex;align-items:center;gap:18px;margin-bottom:26px}
+.me img{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #f6f0e3}
+.me b{display:block;font:700 19px Archivo,Inter,sans-serif}.me span{color:#bdb6a7;font-size:15px}
+.contact h2{font-size:clamp(36px,5vw,62px)}
+.contact p{color:#cfc8b8;max-width:46ch}
 .rows{display:grid;gap:12px}
-.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:16px 18px;border-radius:14px;background:#ffffff10;border:1px solid #ffffff22}
-.row small{display:block;color:#a9c4bd;font-size:13px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;border-radius:14px;background:#ffffff0c;border:1px solid #ffffff1f}
+.row small{display:block;color:#a9a294;font-size:13px}
 .row a{text-decoration:none;font-weight:600;overflow-wrap:anywhere}.row a:hover{text-decoration:underline}
-.copy{background:#ffffff1c;color:#fff;border:1px solid #ffffff33;border-radius:10px;min-height:40px;padding:0 14px;font:600 14px Inter;cursor:pointer}
-footer.site{background:var(--pine);color:#a9c4bd;font-size:14px;text-align:center;padding:22px;border-top:1px solid #ffffff1a}
-@media(max-width:860px){.hero .wrap,.feature,.contact .wrap{grid-template-columns:minmax(0,1fr)}.portrait{max-width:340px;order:-1}.badge{left:0}}
-@media(max-width:600px){.time li{grid-template-columns:minmax(0,1fr);gap:4px}nav .links{margin-left:0;width:100%}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card .img img{transition:none}}
+.copy{background:#f6f0e31a;color:#f6f0e3;border:1px solid #f6f0e340;border-radius:10px;min-height:40px;padding:0 14px;font:600 14px Inter;cursor:pointer}
+footer.site{background:var(--char);color:#8f897c;font-size:14px;padding:0 max(5vw,18px) 26px}
+footer.site .wrap{border-top:1px solid #ffffff1a;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.reveal.on{opacity:1;transform:none}
+@media(max-width:1000px){.grid3,.quotes,.certs{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+ .hero{min-height:0}.hero .wrap{grid-template-columns:minmax(0,1fr)}
+ .hero .photo{position:relative;width:100%;height:420px;order:-1}
+ .hero .photo img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 35%);mask-image:linear-gradient(0deg,transparent 0,#000 35%);object-position:50% 12%}
+ .hero .text{padding-top:0}.hero .vstripe{display:none}
+ .about .wrap,.cap,.xp,.writing,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .xp aside{position:static}.frame{max-width:420px}.writing .frame{display:none}
+}
+@media(max-width:600px){.grid3,.quotes,.certs,.skills,.feat{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn,.card,.cert{transition:none}}
 </style>
 </head>
 <body>
 <nav aria-label="Main"><div class="wrap">
-  <a href="#top" aria-label="Home"><img src="img/logo.png" alt=""></a>
-  <div class="links"><a href="#work">Work</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#writing">Writing</a><a href="#contact">Contact</a></div>
+  <a class="brand" href="#top"><img src="img/logo.png" alt="">Isaiah Talens</a>
+  <div class="links"><a href="#about">About</a><a href="#capstone">Capstone</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#writing">Writing</a></div>
+  <a class="cta" href="#contact">Hire me</a>
 </div></nav>
 
-<header class="hero band" id="top"><div class="wrap">
-  <div>
-    <span class="tag"><span class="dot"></span>Open to remote, full-time work</span>
-    <h1>Isaiah Genre M. Talens</h1>
-    <div class="role">Web Developer · SEO & Shopify · BSIT Graduate</div>
-    <p>I build responsive websites with HTML, CSS, JavaScript, PHP and WordPress, and I've spent the last two years doing remote work for real clients: SEO content, Shopify store management, social media and customer support. I like work where clean code and clear words both matter.</p>
+<header class="hero" id="top">
+  <div class="photo"><div class="vstripe"></div><img src="img/hero.jpg" alt="Isaiah Talens in a barong Tagalog, smiling"></div>
+  <div class="wrap"><div class="text">
+    <span class="status"><i></i>Open to full-time remote work</span>
+    <h1>Isaiah Talens<span>Web Developer · SEO & Shopify · BSIT Graduate</span></h1>
+    <p class="intro">I build responsive websites and keep them running — the code, the content and the customers. Fresh BSIT graduate from Holy Angel University with two years of remote client work behind me.</p>
     <div class="btns">
-      <a class="btn main" href="#contact">Hire me</a>
-      <a class="btn ghost" href="#work">See my capstone</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/isaiah-talens/">LinkedIn</a>
+      <a class="btn red" href="#contact">Let's talk</a>
+      <a class="btn cream" href="#capstone">See my capstone</a>
+      <a class="btn cream" href="https://www.linkedin.com/in/isaiah-talens/">LinkedIn ↗</a>
     </div>
-    <div class="facts">
-      <span><b>Angeles City</b>, Pampanga</span>
-      <span><b>BS Information Technology</b>, Holy Angel University 2026</span>
-      <span><b>Day or night shift</b> · 500 Mbps + backup power</span>
+    <div class="stats">
+      <div><b>2 yrs</b><span>remote client work</span></div>
+      <div><b>20+</b><span>SEO articles a month</span></div>
+      <div><b>3+</b><span>Shopify clients</span></div>
+      <div><b>0</b><span>missed deadlines in 6 months</span></div>
     </div>
-  </div>
-  <div class="portrait">
-    <img src="img/isaiah.png" alt="Isaiah Talens in his graduation toga">
-    <div class="badge"><b>Hi, I'm Iggie</b>Web dev · Writer · VA</div>
-  </div>
-</div></header>
+  </div></div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
 
-<section class="band" id="work"><div class="wrap feature">
-  <div class="shot"><img src="img/linaw.jpg" alt="Linaw PH home screen: Every applicant gets a seat" loading="lazy"></div>
-  <div>
-    <div class="kicker">Capstone project · Holy Angel University</div>
-    <h2>Linaw PH</h2>
-    <p>A free résumé builder and transparent job-matching platform for Filipino job seekers, piloted with Clark Outsourcing in the Clark Freeport Zone. Every applicant gets an honest compatibility score against real openings, with the maths shown, and nobody is auto-rejected.</p>
-    <ul class="ticks">
-      <li>Guided résumé wizard with 14 ATS-safe designs and a live preview</li>
-      <li>Rule-based match scores: skills 50, education 25, experience 25</li>
-      <li>Recruiter dashboard with ranked applicants, department routing and a full status history</li>
-      <li>Light and dark mode, responsive down to 390 px, 95 automated server tests</li>
-    </ul>
-    <ul class="chips"><li>Angular 21</li><li>Node / Express</li><li>TypeScript</li><li>Supabase / PostgreSQL</li><li>Docker</li></ul>
-    <div class="btns"><a class="btn dark" href="https://linaw-ph.vercel.app">Open live demo</a></div>
+<section class="about band" id="about"><div class="wrap">
+  <figure class="frame reveal" style="margin:0"><div class="vstripe"></div><img src="img/grad.jpg" alt="Isaiah Talens in his graduation gown holding his cap" loading="lazy"><figcaption>BSIT · Holy Angel University · 2026</figcaption></figure>
+  <div class="reveal">
+    <span class="kick">About me</span>
+    <h2>Hi, I'm Isaiah — friends call me Iggie.</h2>
+    <p class="lead">I'm a web developer from Angeles City, Pampanga, who likes work where clean code and clear words both matter.</p>
+    <p>I fell for programming at CMRICTHS, a computer-focused high school, and went on to a BS in Information Technology majoring in Website Development. Along the way I've built websites for school and clients, written SEO content for food, delivery and car rental brands, run Shopify stores for remote clients, and handled customer and IT support.</p>
+    <p>I led my capstone team in building Linaw PH, a résumé builder and transparent job-matching platform now piloted with Clark Outsourcing. I'm looking for a full-time remote role where I can keep shipping work like that.</p>
+    <div class="pills">
+      <div class="pill"><b>Based in</b>Angeles City, PH</div>
+      <div class="pill"><b>Works</b>Day or night shift</div>
+      <div class="pill"><b>Setup</b>500 Mbps + backup power</div>
+    </div>
   </div>
 </div></section>
 
-<section class="band alt" id="projects"><div class="wrap">
-  <h2>More projects</h2>
-  <p class="lead">School and client builds, from restobars to car rentals.</p>
+<section class="band" id="capstone"><div class="wrap cap">
+  <div class="browser reveal"><div class="bar"><i></i><i></i><i></i><span>linawph.online</span></div><img src="img/linaw.jpg" alt="Linaw PH landing page: Every applicant gets a seat" loading="lazy"></div>
+  <div class="reveal">
+    <span class="kick">Capstone project · Team leader</span>
+    <h2>Linaw PH</h2>
+    <p>A free résumé builder and transparent job-matching platform for Filipino job seekers, piloted with Clark Outsourcing in the Clark Freeport Zone. Every applicant gets an honest compatibility score against real openings, with the maths shown, and nobody is auto-rejected. I led the team and built most of the system.</p>
+    <div class="feat">
+      <div><b>14</b>ATS-safe résumé designs with live preview</div>
+      <div><b>50 / 25 / 25</b>published scoring: skills, education, experience</div>
+      <div><b>95</b>automated server tests</div>
+      <div><b>3 roles</b>job seekers, recruiters and admins</div>
+    </div>
+    <ul class="chips"><li>Angular 21</li><li>Node / Express</li><li>TypeScript</li><li>Supabase / PostgreSQL</li><li>Docker</li></ul>
+    <div class="btns"><a class="btn dark" href="https://linawph.online">Open live demo ↗</a><a class="btn outline" href="https://github.com/Talenss/CapstoneWebsite">View code</a></div>
+  </div>
+</div></section>
+
+<section class="alt band" id="projects"><div class="wrap">
+  <div class="head"><div><h2>More projects</h2><p>School and client builds, from a restobar to a car rental business.</p></div><a class="btn outline" href="https://github.com/Talenss">All repos on GitHub ↗</a></div>
   <div class="grid3" id="projGrid"></div>
 </div></section>
 
-<section class="band" id="experience"><div class="wrap">
-  <h2>Experience</h2>
-  <p class="lead">Two years of remote and on-site work while studying.</p>
+<section class="band" id="experience"><div class="wrap xp">
+  <aside class="reveal">
+    <h2>Experience</h2>
+    <p>Two years of remote and on-site work while studying, from barista shifts to Shopify stores to IT support.</p>
+    <a class="btn red" href="#contact">Work with me</a>
+  </aside>
   <ul class="time" id="timeList"></ul>
 </div></section>
 
-<section class="band alt" id="skills"><div class="wrap">
-  <h2>Skills</h2>
-  <p class="lead">What I use day to day.</p>
+<div class="stripe" aria-hidden="true"></div>
+<section class="darkband band" id="skills"><div class="wrap">
+  <div class="head"><div><h2>Skills</h2><p>What I use day to day, plus certifications you can verify.</p></div></div>
   <div class="skills" id="skillGrid"></div>
-</div></section>
-
-<section class="band" id="certs"><div class="wrap">
-  <h2>Certifications</h2>
-  <p class="lead">Each one links to its verification page.</p>
   <div class="certs" id="certGrid"></div>
 </div></section>
 
-<section class="band alt" id="words"><div class="wrap">
-  <h2>What people say</h2>
-  <p class="lead">From a co-worker, a friend I helped build a site, and a mentor.</p>
+<section class="alt band" id="words"><div class="wrap">
+  <div class="head"><div><h2>What people say</h2><p>From a co-worker, a friend I helped build a website, and a mentor.</p></div></div>
   <div class="quotes" id="quoteGrid"></div>
 </div></section>
 
-<section class="band" id="writing"><div class="wrap">
-  <h2>Writing</h2>
-  <p class="lead">Two short essays about how I got here.</p>
-  <details><summary>My journey as a web developer: from passion to struggles and growth</summary>
-    <p>My journey into the world of web development began when I attended CMRICTHS, a specialized school focused on computers, covering everything from Microsoft applications to coding and even hardware. It was here that I discovered my love for programming—especially web development. While I wasn't the best at designing, I excelled at coding, often bringing my classmates' creative visions to life during group projects.</p>
-    <p>However, my passion for coding faded when the pandemic hit. Without access to a PC or laptop, I was unable to practice, and the excitement I once had for coding slowly disappeared. The long months of isolation drained me—not just academically but also mentally. I felt lost, stuck in a cycle of boredom and uncertainty, with no clear direction in life.</p>
-    <p>When the world slowly reopened and face-to-face classes resumed, something inside me reignited. The spark of curiosity and creativity began to return, but it wasn't the same as before. I realized that the struggles I faced during the pandemic had changed me.</p>
-    <p>Now, as I continue on my web development journey, I see those difficult times as a test of resilience. Every struggle is an opportunity for growth. The road ahead is uncertain, but I am determined to rebuild my passion, refine my skills, and become stronger than ever.</p>
-  </details>
-  <details><summary>Why I took jobs outside my dream field</summary>
-    <p>Many people assume that once you have a dream career in mind, every job you take should be aligned with that goal. But life doesn't always work that way. I chose to work jobs that were unrelated to my dream career not because I lost sight of my passion, but because I wanted to help my parents and support myself.</p>
-    <p>While these jobs were outside the field I envisioned for my future, they provided me with something equally valuable—real-world experience. Learning how to adapt, communicate, and handle pressure in these roles has been just as important as technical skills in my journey toward my dream job.</p>
-    <p>Another reason was financial responsibility. The cost of living and household expenses kept rising, and I didn't want my parents to bear that burden alone. Taking on jobs, even outside my preferred field, allowed me to contribute and gain a deeper appreciation for hard work and financial independence.</p>
-    <p>Looking back, I don't regret stepping into unfamiliar roles. These experiences taught me discipline, resilience, and a strong work ethic. Every job, no matter how unrelated, has played a part in shaping who I am today, and for that, I am grateful.</p>
-  </details>
+<section class="band" id="writing"><div class="wrap writing">
+  <figure class="frame reveal" style="margin:0"><img src="img/formal.jpg" alt="Formal portrait of Isaiah Talens in a barong" loading="lazy"></figure>
+  <div>
+    <div class="head" style="margin-bottom:18px"><div><h2>Writing</h2><p>Two short essays about how I got here.</p></div></div>
+    <details open><summary><span>My journey as a web developer<small class="teaser">From a computer-focused high school, through the pandemic, and back to code.</small></span></summary>
+      <p>My journey into the world of web development began when I attended CMRICTHS, a specialized school focused on computers, covering everything from Microsoft applications to coding and even hardware. It was here that I discovered my love for programming—especially web development. While I wasn't the best at designing, I excelled at coding, often bringing my classmates' creative visions to life during group projects.</p>
+      <p>However, my passion for coding faded when the pandemic hit. Without access to a PC or laptop, I was unable to practice, and the excitement I once had for coding slowly disappeared. The long months of isolation drained me—not just academically but also mentally.</p>
+      <p>When the world slowly reopened and face-to-face classes resumed, something inside me reignited. I realized that the struggles I faced during the pandemic had changed me, and that the setbacks were challenges I had to overcome.</p>
+      <p>Now I see those difficult times as a test of resilience. Every struggle is an opportunity for growth, and I am determined to keep refining my skills and become stronger than ever.</p>
+    </details>
+    <details><summary><span>Why I took jobs outside my dream field<small class="teaser">On working to help my family, and what those jobs taught me.</small></span></summary>
+      <p>Many people assume that once you have a dream career in mind, every job you take should be aligned with that goal. But life doesn't always work that way. I chose to work jobs that were unrelated to my dream career not because I lost sight of my passion, but because I wanted to help my parents and support myself.</p>
+      <p>Those jobs gave me something equally valuable—real-world experience. Learning how to adapt, communicate, and handle pressure has been just as important as technical skills in my journey toward my dream job.</p>
+      <p>The cost of living and household expenses kept rising, and I didn't want my parents to bear that burden alone. Working, even outside my preferred field, let me contribute and gave me a deeper appreciation for hard work and financial independence.</p>
+      <p>Looking back, I don't regret stepping into unfamiliar roles. They taught me discipline, resilience, and a strong work ethic, and every one of them has shaped who I am today.</p>
+    </details>
+  </div>
 </div></section>
 
+<div class="stripe" aria-hidden="true"></div>
 <section class="contact band" id="contact"><div class="wrap">
-  <div>
-    <h2>Let's work together.</h2>
-    <p>I'm looking for full-time remote roles in web development, SEO, e-commerce support or customer support, and I'm happy to work US or AU hours.</p>
+  <div class="reveal">
+    <div class="me"><img src="img/headshot.jpg" alt="Isaiah Talens headshot"><div><b>Isaiah Genre M. Talens</b><span>Angeles City, Pampanga · Open to remote</span></div></div>
+    <h2>Let's build something together.</h2>
+    <p>I'm looking for full-time remote roles in web development, SEO, e-commerce or customer support, and I'm happy to work US or AU hours.</p>
   </div>
-  <div class="rows">
+  <div class="rows reveal">
     <div class="row"><div><small>Email</small><a href="mailto:talensisaiah@gmail.com">talensisaiah@gmail.com</a></div><button class="copy" data-copy="talensisaiah@gmail.com">Copy</button></div>
     <div class="row"><div><small>Phone</small><a href="tel:+639192208211">+63 919 220 8211</a></div><button class="copy" data-copy="+63 919 220 8211">Copy</button></div>
     <div class="row"><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/isaiah-talens/">linkedin.com/in/isaiah-talens</a></div></div>
     <div class="row"><div><small>GitHub</small><a href="https://github.com/Talenss">github.com/Talenss</a></div></div>
   </div>
 </div></section>
-<footer class="site">© 2026 Isaiah Talens · Angeles City, Pampanga, Philippines</footer>
+<footer class="site"><div class="wrap"><span>© 2026 Isaiah Talens</span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const projects=[
- {t:'88 Radar',img:'img/88radar.jpg',meta:'Restobar website · WEBPUB, team project',d:'A dark, atmospheric site for a bar and karaoke venue, with a food and drinks menu, karaoke and event booking, and customer reviews.',stack:'HTML, CSS, JavaScript, PHP, MySQL',links:[['Live site','https://talenss.github.io/88-Radar../']]},
- {t:'OrderBlitz',img:'img/orderblitz.jpg',meta:'Food delivery system · INTROWEB, team project',d:'A food delivery platform with menu browsing, ordering, order tracking, checkout and user accounts, built around simple UI/UX.',stack:'HTML, CSS, JavaScript, PHP, MySQL, MongoDB',links:[['Live site','https://talenss.github.io/OrderBlitz/'],['Code','https://github.com/Talenss/OrderBlitz']]},
- {t:'Project Red',img:'',meta:'Car rental website · client consulting',d:'A car rental site with vehicle listings, booking and price estimates. I advised on UX/UI improvements and back-end structure.',stack:'HTML, CSS, JavaScript',links:[['Live site','https://talenss.github.io/ProjectRed/']]}
+ {t:'88 Radar',img:'img/88radar.jpg',meta:'Restobar website · WEBPUB team project',d:'A dark, atmospheric site for a bar and karaoke venue, with a food and drinks menu, karaoke and event booking, and customer reviews.',stack:'HTML · CSS · JavaScript · PHP · MySQL',links:[['Live site','https://talenss.github.io/88-Radar../']]},
+ {t:'OrderBlitz',img:'img/orderblitz.jpg',meta:'Food delivery system · INTROWEB team project',d:'A food delivery platform with menu browsing, ordering, order tracking, checkout and user accounts, built around simple UI/UX.',stack:'HTML · CSS · JavaScript · PHP · MySQL · MongoDB',links:[['Live site','https://talenss.github.io/OrderBlitz/'],['Code','https://github.com/Talenss/OrderBlitz']]},
+ {t:'Project Red',img:'',meta:'Car rental website · client consulting',d:'A car rental site with vehicle listings, booking and price estimates. I advised on UX/UI improvements and back-end structure.',stack:'HTML · CSS · JavaScript',links:[['Live site','https://talenss.github.io/ProjectRed/']]}
 ];
-document.getElementById('projGrid').innerHTML=projects.map(p=>`<article class="card"><div class="img">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.t)} website screenshot" loading="lazy">`:`<div class="ph">${esc(p.t)}</div>`}</div><div class="body"><div class="meta">${esc(p.meta)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="meta">${esc(p.stack)}</div><div class="act">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])} →</a>`).join('')}</div></div></article>`).join('');
+document.getElementById('projGrid').innerHTML=projects.map(p=>`<article class="card reveal"><div class="img">${p.img?`<img src="${esc(p.img)}" alt="${esc(p.t)} website screenshot" loading="lazy">`:`<div class="ph">${esc(p.t)}</div>`}</div><div class="body"><div class="meta">${esc(p.meta)}</div><h3>${esc(p.t)}</h3><p>${esc(p.d)}</p><div class="meta">${esc(p.stack)}</div><div class="act">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])} ↗</a>`).join('')}</div></div></article>`).join('');
 const jobs=[
- ['Jul 2026 – Present','Information Technology Intern','Clark Outsourcing · On-site, Angeles','Day-to-day technical support: hardware and software troubleshooting, computer setup and maintenance, working with the IT team on procedures.'],
- ['Apr – Oct 2025','Virtual Assistant (E-commerce, web and social media)','VA Luxe · Remote','Managed Shopify stores, website content and social media for 3+ business clients, from furniture to alternative medicine brands. Zero missed deadlines over 6 months.'],
+ ['Jul – Oct 2026','Information Technology Intern','Clark Outsourcing · Angeles','Day-to-day technical support: hardware and software troubleshooting, computer setup and maintenance, working with the IT team on procedures.'],
+ ['Apr – Oct 2025','Virtual Assistant — E-commerce, Web & Social','Luxe · Remote','Managed Shopify stores, website content and social media for 3+ business clients, from furniture to alternative medicine brands. Zero missed deadlines over 6 months.'],
  ['Mar – Apr 2025','Customer Support Representative','TaskUs · BPO','Resolved chat and voice inquiries, exceeded QA benchmarks and documented 100% of interactions.'],
  ['Nov 2024 – Apr 2025','SEO Content Writer','Freelance · Remote','Wrote 20+ SEO articles a month plus website copy for food and beverage, food delivery, car rental and general business sites, with keyword research, briefs and on-page optimization.'],
- ['2021 – 2023','Barista, kitchen helper and store clerk','Nav’s Coffee Hideout, Ylang Ylang, Shakey’s, 7-Eleven','Customer-facing work that paid my way through school and taught me speed, accuracy and calm under pressure.']
+ ['2021 – 2023','Barista, kitchen helper and store clerk','Nav’s Coffee Hideout · Ylang Ylang · Shakey’s · 7-Eleven','Customer-facing work that helped pay my way through school and taught me speed, accuracy and calm under pressure.']
 ];
-document.getElementById('timeList').innerHTML=jobs.map(j=>`<li><div class="when">${esc(j[0])}</div><div><h3>${esc(j[1])}</h3><div class="org">${esc(j[2])}</div><p>${esc(j[3])}</p></div></li>`).join('');
+document.getElementById('timeList').innerHTML=jobs.map(j=>`<li class="reveal"><div class="when">${esc(j[0])}</div><h3>${esc(j[1])}</h3><div class="org">${esc(j[2])}</div><p>${esc(j[3])}</p></li>`).join('');
 const skills=[
- ['Web development',['HTML5','CSS3','JavaScript','PHP','MySQL','Responsive design','Git','Vue.js (basics)','Java']],
- ['CMS and e-commerce',['WordPress','Shopify','cPanel','Figma (basic)']],
- ['SEO and content',['On-page SEO','Keyword research','Content briefs','Website copy','Google Analytics']],
- ['Support and admin',['Customer support (chat, email, voice)','Technical support','Google Workspace','Microsoft Office','Data entry']]
+ ['Web development',['HTML5','CSS3','JavaScript','TypeScript','Angular','PHP','MySQL','Node.js','Git','Responsive design']],
+ ['CMS & e-commerce',['WordPress','Shopify','cPanel','Figma (basic)']],
+ ['SEO & content',['On-page SEO','Keyword research','Content briefs','Website copy','Google Analytics']],
+ ['Support & admin',['Chat, email & voice support','IT support','Google Workspace','Microsoft Office','Data entry']]
 ];
-document.getElementById('skillGrid').innerHTML=skills.map(s=>`<div><h3>${esc(s[0])}</h3><ul class="chips">${s[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('skillGrid').innerHTML=skills.map(s=>`<div class="skill reveal"><h3>${esc(s[0])}</h3><ul>${s[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('');
 const certs=[
  ['img/cert-rwd.jpg','Responsive Web Design','freeCodeCamp · Jan 2024','https://www.freecodecamp.org/certification/fccfd7d72fb-7552-47d7-8789-67e248e16186/responsive-web-design'],
- ['img/cert-js.jpg','JavaScript Algorithms and Data Structures','freeCodeCamp · Mar 2024','https://www.freecodecamp.org/certification/fccfd7d72fb-7552-47d7-8789-67e248e16186/javascript-algorithms-and-data-structures'],
+ ['img/cert-js.jpg','JavaScript Algorithms & Data Structures','freeCodeCamp · Mar 2024','https://www.freecodecamp.org/certification/fccfd7d72fb-7552-47d7-8789-67e248e16186/javascript-algorithms-and-data-structures'],
  ['img/cert-figma.jpg','Work with Components in Figma','Coursera Project Network · Oct 2024','https://www.coursera.org/account/accomplishments/verify/Y54HW8CS84CV']
 ];
-document.getElementById('certGrid').innerHTML=certs.map(c=>`<a class="cert" href="${esc(c[3])}"><img src="${esc(c[0])}" alt="${esc(c[1])} certificate" loading="lazy"><div><b>${esc(c[1])}</b><span>${esc(c[2])} · Verify →</span></div></a>`).join('');
+document.getElementById('certGrid').innerHTML=certs.map(c=>`<a class="cert reveal" href="${esc(c[3])}"><img src="${esc(c[0])}" alt="${esc(c[1])} certificate" loading="lazy"><div><b>${esc(c[1])}</b><span>${esc(c[2])} · Verify ↗</span></div></a>`).join('');
 const quotes=[
  ['Working with Talens has been an absolute pleasure. His dedication, problem-solving skills, and ability to collaborate make him an invaluable team member. He always brings innovative ideas to the table and ensures that projects are completed efficiently and with high quality.','Joshua Lomocso','Co-worker'],
  ['Talens was a huge help in guiding me through the process of creating our website. His expert advice and clear recommendations made it so much easier to develop a site that met our needs.','Yohance Dela Cruz','Friend'],
  ['Iggie is a talented and hardworking developer who is always eager to learn and improve. His ability to adapt to new challenges makes him stand out. As a mentor, I have seen his growth firsthand.','James Porter','Mentor']
 ];
-document.getElementById('quoteGrid').innerHTML=quotes.map(q=>`<blockquote><p>“${esc(q[0])}”</p><footer>${esc(q[1])} <span>· ${esc(q[2])}</span></footer></blockquote>`).join('');
-document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>b.textContent='Copy',1800)}));
+document.getElementById('quoteGrid').innerHTML=quotes.map(q=>`<blockquote class="reveal"><p>${esc(q[0])}</p><footer>${esc(q[1])}<span>${esc(q[2])}</span></footer></blockquote>`).join('');
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied'}catch(e){b.textContent='Select to copy'}setTimeout(()=>b.textContent='Copy',1800)}));
+const els=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add('on'));
 }
 </script>
 </body>
